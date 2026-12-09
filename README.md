@@ -1,46 +1,23 @@
-# Astro Starter Kit: Basics
+# Portfolio v2
 
-```sh
-npm create astro@latest -- --template basics
-```
+> 🚧 **Status: Sedang dalam proses pengembangan (Work in Progress)**
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Repositori ini berisi source code untuk website portfolio versi kedua yang sedang dalam tahap pembuatan.
 
-## 🚀 Project Structure
+## Tech Stack
 
-Inside of your Astro project, you'll see the following folders and files:
+- **Framework:** [Astro](https://astro.build/) & [React](https://react.dev/)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/) & [shadcn/ui](https://ui.shadcn.com/)
+- **Deployment:** [Cloudflare](https://www.cloudflare.com/) (via `@astrojs/cloudflare` & Wrangler)
 
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
-```
+## Perintah Pengembangan
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+Jalankan perintah berikut dari root direktori proyek:
 
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+| Perintah | Deskripsi |
+| :--- | :--- |
+| `npm install` | Menginstal seluruh dependensi |
+| `npm run dev` | Menjalankan server lokal di `localhost:4321` |
+| `npm run build` | Mem-build proyek untuk produksi ke `./dist/` |
+| `npm run preview` | Pratinjau hasil build secara lokal |
+| `npm run deploy` | Build dan deploy ke Cloudflare menggunakan Wrangler |
